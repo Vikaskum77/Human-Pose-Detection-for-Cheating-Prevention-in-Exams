@@ -1,0 +1,3 @@
+Model,Advantages,Disadvantages
+64 units,Higher test accuracy; highest precision; highest F1-score; only 3 false alarms; smaller and faster model; better for balanced exam monitoring.,Misses more suspicious sequences than 128-unit model: 8 false negatives instead of 4.
+128 units,Higher suspicious recall; detects more suspicious sequences; false negatives reduced from 8 to 4; useful when missing cheating is the biggest concern.,"Accuracy slightly lower; precision lower; false alarms increased from 3 to 8; parameters increased from 162,369 to 390,209; model file is larger and inference/training is heavier."

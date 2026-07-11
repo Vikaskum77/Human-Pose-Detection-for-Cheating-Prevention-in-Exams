@@ -1,0 +1,12 @@
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.14
+ultralytics
+tensorflow==2.16.1
+numpy>=1.26,<2
+protobuf>=4.25.3,<5
+pandas
+scikit-learn
+fastapi
+uvicorn
+python-multipart

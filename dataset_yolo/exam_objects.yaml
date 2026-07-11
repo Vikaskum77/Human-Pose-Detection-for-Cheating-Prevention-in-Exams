@@ -1,0 +1,12 @@
+# Replace these folders with your annotated YOLO image dataset.
+# Each image needs a matching .txt label file in YOLO format:
+# class_id x_center y_center width height
+path: dataset_yolo
+train: images/train
+val: images/val
+
+names:
+  0: phone
+  1: book
+  2: chit
+  3: person

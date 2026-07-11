@@ -1,0 +1,71 @@
+{
+  "model": "Bi-LSTM 128 units per direction",
+  "model_path": "RESULTS/model_1/cheating_bilstm_lstm128.keras",
+  "feature_csv": "outputs/features/frame_features_20260517_landmark_motion.csv",
+  "epochs_ran": 14,
+  "train_sequences": 1575,
+  "test_sequences": 376,
+  "total_sequences": 1951,
+  "threshold": 0.56,
+  "best_threshold_metrics": {
+    "threshold": 0.56,
+    "accuracy": 0.9680851063829787,
+    "precision": 0.9583333333333334,
+    "recall": 0.9787234042553191,
+    "f1": 0.968421052631579,
+    "f2": 0.9745762711864406,
+    "confusion_matrix": [
+      [
+        180,
+        8
+      ],
+      [
+        4,
+        184
+      ]
+    ]
+  },
+  "confusion_matrix": [
+    [
+      180,
+      8
+    ],
+    [
+      4,
+      184
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9782608695652174,
+      "recall": 0.9574468085106383,
+      "f1-score": 0.967741935483871,
+      "support": 188.0
+    },
+    "1": {
+      "precision": 0.9583333333333334,
+      "recall": 0.9787234042553191,
+      "f1-score": 0.968421052631579,
+      "support": 188.0
+    },
+    "accuracy": 0.9680851063829787,
+    "macro avg": {
+      "precision": 0.9682971014492754,
+      "recall": 0.9680851063829787,
+      "f1-score": 0.9680814940577249,
+      "support": 376.0
+    },
+    "weighted avg": {
+      "precision": 0.9682971014492754,
+      "recall": 0.9680851063829787,
+      "f1-score": 0.9680814940577249,
+      "support": 376.0
+    }
+  },
+  "model_architecture": {
+    "type": "Bi-LSTM",
+    "lstm_units_per_direction": 128,
+    "bidirectional_output_features": 256,
+    "dense_units": 32
+  }
+}

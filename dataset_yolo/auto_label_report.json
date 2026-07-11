@@ -1,0 +1,82 @@
+{
+  "source_folders": [
+    "unlabeled_phone_like",
+    "unlabeled_book_like",
+    "unlabeled_person_like",
+    "unlabeled_chit_like"
+  ],
+  "unique_images_seen": 327,
+  "duplicate_files_skipped": 29,
+  "duplicate_examples": [
+    "dataset_yolo\\images\\unlabeled_person_like\\80_JPG.rf.18bab50e3a5d223604c56ddbe63c6dae.jpg",
+    "dataset_yolo\\images\\unlabeled_person_like\\82_JPG.rf.a414658f07794fbe8c7f40e9e280d660.jpg",
+    "dataset_yolo\\images\\unlabeled_person_like\\IMG_6463_jpg.rf.1217f9b009035611c5b0b61455c474f2.jpg",
+    "dataset_yolo\\images\\unlabeled_person_like\\IMG_6463_jpg.rf.fc12f28b1a174a6dd19383059cbc196b - Copy.jpg",
+    "dataset_yolo\\images\\unlabeled_person_like\\IMG_6463_jpg.rf.fc12f28b1a174a6dd19383059cbc196b.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\30_jpg.rf.59f372e73e2942cdfe012c1c9ee8712e.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\31_jpg.rf.1ad1025f2d4d95d4059c01558a2c0983.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\32_jpg.rf.0f631e9976b2af74d7f64ba36adfc954.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\35_jpg.rf.271da93cd9c19313f106756931ce19d5.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\37_jpg.rf.2d9c3b0da6ac81b28e17fb6e0f620f65.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\40_jpg.rf.21e165d9d3e11bce0c0a737356903804.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\44_jpg.rf.83201dc3b58e925dd672e36b575d2c9c.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\45_jpg.rf.6a9b4cb77d76efce146f49c2c5e07783.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\46_jpg.rf.4f5bbf9a5034a3a8858f896245d67729.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\47_jpg.rf.65ea8edc47f858ae5bc3ea1e2ebbd1ad.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\52_jpg.rf.acf79517d9157a26a62b6853f79df8bd - Copy - Copy.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\52_jpg.rf.acf79517d9157a26a62b6853f79df8bd - Copy.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\52_jpg.rf.acf79517d9157a26a62b6853f79df8bd.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\IMG_6373_jpg.rf.d84f9645e822c61ad666df5ca5fed417.jpg",
+    "dataset_yolo\\images\\unlabeled_chit_like\\IMG_6430_jpg.rf.136c73ab4b452a97b46006c42494f1ff.jpg"
+  ],
+  "labeled_images_written": {
+    "val": 56,
+    "train": 227
+  },
+  "source_counts_by_split": {
+    "train": {
+      "unlabeled_book_like": 22,
+      "unlabeled_chit_like": 13,
+      "unlabeled_person_like": 26,
+      "unlabeled_phone_like": 166
+    },
+    "val": {
+      "unlabeled_book_like": 6,
+      "unlabeled_chit_like": 3,
+      "unlabeled_person_like": 6,
+      "unlabeled_phone_like": 41
+    }
+  },
+  "model_label_counts": {
+    "0": 213,
+    "1": 90,
+    "3": 390
+  },
+  "manual_label_counts": {
+    "2": 16
+  },
+  "class_counts_by_split": {
+    "train": {
+      "0": 167,
+      "1": 76,
+      "2": 13,
+      "3": 316
+    },
+    "val": {
+      "0": 46,
+      "1": 14,
+      "2": 3,
+      "3": 74
+    }
+  },
+  "skipped_low_conf": {
+    "0": 18,
+    "3": 106
+  },
+  "classes": {
+    "0": "phone",
+    "1": "book",
+    "2": "chit",
+    "3": "person"
+  }
+}

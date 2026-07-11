@@ -1,0 +1,15 @@
+metric,value
+lstm_units_per_direction,128
+model_parameters,390209
+epochs_ran,14
+best_threshold,0.56
+train_sequences,1575
+test_sequences,376
+test_accuracy,0.9680851063829787
+test_precision,0.9583333333333334
+test_recall,0.9787234042553191
+test_f1,0.968421052631579
+test_tn,180
+test_fp,8
+test_fn,4
+test_tp,184

@@ -1,0 +1,74 @@
+{
+  "baseline_lstm64_current_app_model": {
+    "lstm_units_per_direction": 64,
+    "parameters": 162369,
+    "threshold": 0.45,
+    "test_accuracy": 0.9707446808510638,
+    "test_precision": 0.9836065573770492,
+    "test_recall": 0.9574468085106383,
+    "test_f1": 0.9703504043126685,
+    "test_confusion_matrix": [
+      [
+        185,
+        3
+      ],
+      [
+        8,
+        180
+      ]
+    ]
+  },
+  "experiment_lstm128_model_1": {
+    "lstm_units_per_direction": 128,
+    "parameters": 390209,
+    "threshold": 0.56,
+    "test_accuracy": 0.9680851063829787,
+    "test_precision": 0.9583333333333334,
+    "test_recall": 0.9787234042553191,
+    "test_f1": 0.968421052631579,
+    "test_confusion_matrix": [
+      [
+        180,
+        8
+      ],
+      [
+        4,
+        184
+      ]
+    ]
+  },
+  "decision": "128 units improved suspicious recall and reduced false negatives, but overall accuracy decreased slightly and false positives increased. Keep 64 for balanced accuracy; use 128 only if recall is more important.",
+  "why_lstm64_is_best_here": [
+    "The 64-unit model has slightly higher test accuracy: 97.07% vs 96.81%.",
+    "The 64-unit model has better precision: 98.36% vs 95.83%, so it creates fewer false accusations/false alarms.",
+    "The 64-unit model has slightly better F1-score: 97.04% vs 96.84%, so its balance between precision and recall is stronger.",
+    "The 64-unit model has only 3 false alarms, while the 128-unit model has 8 false alarms.",
+    "The 64-unit model is smaller: 162,369 parameters vs 390,209 parameters, so it is lighter for webcam and upload inference.",
+    "The dataset has 1,951 total sequences, so the larger 128-unit model is not necessary unless recall is the only priority."
+  ],
+  "advantages_disadvantages": [
+    {
+      "Model": "64 units",
+      "Advantages": "Higher test accuracy; highest precision; highest F1-score; only 3 false alarms; smaller and faster model; better for balanced exam monitoring.",
+      "Disadvantages": "Misses more suspicious sequences than 128-unit model: 8 false negatives instead of 4."
+    },
+    {
+      "Model": "128 units",
+      "Advantages": "Higher suspicious recall; detects more suspicious sequences; false negatives reduced from 8 to 4; useful when missing cheating is the biggest concern.",
+      "Disadvantages": "Accuracy slightly lower; precision lower; false alarms increased from 3 to 8; parameters increased from 162,369 to 390,209; model file is larger and inference/training is heavier."
+    }
+  ],
+  "metric_differences_128_minus_64_percentage_points": {
+    "accuracy": -0.266,
+    "precision": -2.5273,
+    "recall": 2.1277,
+    "f1": -0.1929
+  },
+  "resource_increase_128_vs_64": {
+    "parameter_ratio": 2.4032,
+    "parameter_increase_percent": 140.32,
+    "model_size_64": "1.90 MB",
+    "model_size_128": "4.51 MB",
+    "model_size_ratio": 2.372
+  }
+}
